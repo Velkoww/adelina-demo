@@ -17,7 +17,8 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#fbf8f6,#17121a);--ink:light-dark(#2a1f2d,#efe7ee);--soft:light-dark(#6d5f70,#b9abb8);
 --plum:light-dark(#3d2740,#2a1c2d);--plum2:light-dark(#563a59,#3b2840);--rose:light-dark(#f0dfdb,#2b2030);
---rose2:light-dark(#e4c6bf,#4a3442);--gold:#c99a4a;--card:light-dark(#fff,#211923);--line:light-dark(#eadcd8,#3a2d3d)}
+--rose2:light-dark(#e4c6bf,#4a3442);--gold:#c99a4a;--card:light-dark(#fff,#211923);--line:light-dark(#eadcd8,#3a2d3d);
+--bb:light-dark(#f2e8f0,#2a1c2d);--bi:light-dark(#2a1f2d,#fff);--bt:light-dark(#53455a,#e6d4e0);--bs:light-dark(#7a6a7c,#cdb8c8);--bl:light-dark(#3d27401f,#ffffff26);--bf:light-dark(#3d274010,#ffffff14);--nav:light-dark(#fffffff2,#2a1c2df2)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -38,13 +39,13 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}
 <body>
 
 <style>
-.nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--plum) 94%,transparent);backdrop-filter:blur(8px);color:#f6eef3}
+.nav{position:sticky;top:0;z-index:20;background:var(--nav);backdrop-filter:blur(8px);color:var(--bi);box-shadow:0 1px 0 var(--bl)}
 .nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,18px);max-width:none}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Literata,serif;font-size:19px;font-weight:600;white-space:nowrap}
 .logo i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#2a1c2d;font-style:normal;font-size:21px}
 .links{display:flex;gap:22px;margin-left:auto;font-size:15px}.links a{text-decoration:none;opacity:.85}.links a:hover{opacity:1}
 .ib{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;flex:none;text-decoration:none}.ib svg{width:21px;height:21px;fill:currentColor}
-.ib.ph{background:var(--gold);color:#2a1c2d}.ib.vb{background:#7360f2;color:#fff}.nav .acts{display:flex;gap:10px}.ib.th{background:#ffffff1a;color:#f6eef3;border:0;cursor:pointer;padding:0}.ib.th:hover{background:#ffffff2e}.ib.th .sun{display:none}:root[data-theme=dark] .ib.th .sun{display:block}:root[data-theme=dark] .ib.th .moon{display:none}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ib.th .sun{display:block}:root:not([data-theme=light]) .ib.th .moon{display:none}}
+.ib.ph{background:var(--gold);color:#2a1c2d}.ib.vb{background:#7360f2;color:#fff}.nav .acts{display:flex;gap:10px}.ib.th{background:var(--bf);color:var(--bi);border:0;cursor:pointer;padding:0}.ib.th:hover{background:var(--bl)}.ib.th .sun{display:none}:root[data-theme=dark] .ib.th .sun{display:block}:root[data-theme=dark] .ib.th .moon{display:none}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ib.th .sun{display:block}:root:not([data-theme=light]) .ib.th .moon{display:none}}
 .vbb{background:#7360f2!important;color:#fff!important}.vbb svg,.cta svg{width:20px;height:20px;fill:currentColor}
 @media(max-width:900px){.links{display:none}.nav .acts{margin-left:auto}}
 @media(max-width:420px){.logo span{font-size:16px}}
@@ -56,18 +57,18 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}
 </div></header>
 
 <style>
-.hero{background:var(--plum);color:#f6eef3;position:relative;overflow:hidden}
-.hero::before{content:"";position:absolute;width:780px;height:780px;right:-180px;top:-260px;border-radius:50%;background:radial-gradient(circle,#7a4f6f55,transparent 65%)}
+.hero{background:var(--bb);color:var(--bt);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:780px;height:780px;right:-180px;top:-260px;border-radius:50%;background:radial-gradient(circle,light-dark(#e4c6bf99,#7a4f6f55),transparent 65%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center;position:relative}
-.hero h1{font-size:clamp(36px,5.2vw,58px);color:#fff}
-.hero .lead{color:#e6d4e0;font-size:19px}
+.hero h1{font-size:clamp(36px,5.2vw,58px);color:var(--bi)}
+.hero .lead{color:var(--bt);font-size:19px}
 .role{color:var(--gold);font-weight:700;margin-bottom:14px;font-size:16px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 30px}
-.cta .a{background:var(--gold);color:#2a1c2d}.cta .b{border-color:#ffffff55;color:#fff;background:transparent}
-.facts{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px;color:#e6d4e0;padding:0;margin:0;list-style:none}
-.facts b{color:#fff}
+.cta .a{background:var(--gold);color:#2a1c2d}.cta .b{border-color:var(--bl);color:var(--bi);background:transparent}
+.facts{display:flex;flex-wrap:wrap;gap:10px 26px;font-size:15px;color:var(--bt);padding:0;margin:0;list-style:none}
+.facts b{color:var(--bi)}
 .arch{position:relative;justify-self:center;width:min(100%,420px);aspect-ratio:4/5}
-.arch .ph{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;border:6px solid #ffffff1c;box-shadow:0 40px 80px -30px #000a;background:#8d8a8d}
+.arch .ph{position:absolute;inset:0;border-radius:999px 999px 28px 28px;overflow:hidden;border:6px solid var(--bf);box-shadow:0 40px 80px -30px #000a;background:#8d8a8d}
 .arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .arch .halo{position:absolute;inset:-22px;border-radius:999px 999px 40px 40px;border:1.5px solid #c99a4a66}
 .note{position:absolute;left:-28px;bottom:42px;background:var(--card);color:var(--ink);border-radius:18px;padding:14px 18px;box-shadow:0 18px 40px -18px #0008;font-size:14px;line-height:1.35;animation:float 6s ease-in-out infinite}
@@ -169,19 +170,19 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}
 </div></section>
 
 <style>
-.pause{background:var(--plum);color:#f6eef3}
+.pause{background:var(--bb);color:var(--bt)}
 .pause .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
-.pause .lead{color:#e6d4e0}
+.pause .lead{color:var(--bt)}
 .br{position:relative;width:min(100%,320px);aspect-ratio:1;justify-self:center;display:grid;place-items:center}
-.br .o{position:absolute;inset:0;border-radius:50%;border:1.5px solid #c99a4a55}
+.br .o{position:absolute;inset:0;border-radius:50%;border:1.5px solid #c99a4a77}
 .br .c{width:42%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3d9a8,#c99a4a 60%,#8f6a2e);box-shadow:0 0 60px #c99a4a66;transition:transform 4s ease-in-out}
-.br .w{position:absolute;bottom:-46px;left:0;right:0;text-align:center;font:600 20px Literata,serif}
-.pause .btn{background:transparent;color:#fff;border-color:#ffffff55}
+.br .w{color:var(--bi);position:absolute;bottom:-46px;left:0;right:0;text-align:center;font:600 20px Literata,serif}
+.pause .btn{background:transparent;color:var(--bi);border-color:var(--bl)}
 @media(max-width:760px){.pause .wrap{grid-template-columns:1fr}.br{width:min(70%,260px);margin-bottom:46px}}
 </style>
 <section class="band pause" id="pauza"><div class="wrap">
   <div>
-    <h2 style="color:#fff">Една минута за вас</h2>
+    <h2 style="color:var(--bi)">Една минута за вас</h2>
     <p class="lead">Когато тревогата се надига, бавното дишане помага на тялото да се успокои. Опитайте: вдишайте, докато кръгът расте, задръжте и издишайте бавно, докато се свива.</p>
     <button class="btn" id="bb" type="button">Започни упражнението</button>
   </div>
@@ -261,11 +262,11 @@ details p{color:var(--soft);margin:0 0 18px}
 </div></section>
 
 <style>
-.contact{background:var(--plum);color:#f6eef3}
+.contact{background:var(--bb);color:var(--bt)}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px)}
 .ci{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:18px}
-.ci li{display:flex;gap:14px;align-items:flex-start}.ci i{flex:none;width:44px;height:44px;border-radius:50%;background:#ffffff14;display:grid;place-items:center;font-style:normal;color:var(--gold)}
-.ci small{display:block;color:#cdb8c8;font-size:14px}.ci a{text-decoration:none;font-weight:700;white-space:nowrap}
+.ci li{display:flex;gap:14px;align-items:flex-start}.ci i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--bf);display:grid;place-items:center;font-style:normal;color:var(--gold)}
+.ci small{display:block;color:var(--bs);font-size:14px}.ci a{color:var(--bi);text-decoration:none;font-weight:700;white-space:nowrap}
 .bk{background:var(--card);color:var(--ink);border-radius:26px;padding:clamp(20px,3vw,32px)}
 .bkh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:10px;font-size:16px}.bkm{color:var(--soft);font-size:14px}
 .days{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin}
@@ -284,7 +285,7 @@ details p{color:var(--soft);margin:0 0 18px}
 .done{text-align:center;padding:30px 10px}.done .ck{width:72px;height:72px;border-radius:50%;background:var(--gold);color:#2a1c2d;display:grid;place-items:center;margin:0 auto 16px;font-size:34px}
 .done h3{font-size:26px}.done p{margin:0 auto 10px;color:var(--soft)}
 .done button{background:none;border:0;text-decoration:underline;color:var(--soft);cursor:pointer;font:15px Manrope;min-height:44px}
-.map{margin-top:26px;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:#ffffff10;border:1px solid #ffffff22}
+.map{margin-top:26px;border-radius:20px;overflow:hidden;aspect-ratio:16/10;background:var(--bf);border:1px solid var(--bl)}
 .map iframe{width:100%;height:100%;border:0;display:block}
 label{font-size:14px;font-weight:600;display:grid;gap:6px}
 input,textarea,select{font:16px Manrope,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
@@ -297,8 +298,8 @@ textarea{min-height:110px;resize:vertical}
 </style>
 <section class="band contact" id="kontakt"><div class="wrap">
   <div>
-    <h2 style="color:#fff">Заявка за консултация</h2>
-    <p class="lead" style="color:#e6d4e0">Първата крачка е най-трудна. Оставете телефона си и удобно за вас време – ще ви се обадя. Предпочитате да говорите? Обадете се или пишете във Viber.</p>
+    <h2 style="color:var(--bi)">Заявка за консултация</h2>
+    <p class="lead" style="color:var(--bt)">Първата крачка е най-трудна. Оставете телефона си и удобно за вас време – ще ви се обадя. Предпочитате да говорите? Обадете се или пишете във Viber.</p>
     <ul class="ci">
       <li><i>☏</i><div><small>Телефон</small><a href="tel:+359885070842">088 507 0842</a></div></li>
       <li><i>✉</i><div><small>Viber</small><a href="viber://chat?number=%2B359885070842">Пишете във Viber</a></div></li>
@@ -328,16 +329,16 @@ textarea{min-height:110px;resize:vertical}
 </div></section>
 
 <style>
-footer{background:#1c1220;color:#cdb8c8;font-size:14px;padding:26px max(5vw,18px)}
+footer{background:light-dark(#3d2740,#120c14);color:#e6d4e0;font-size:14px;padding:26px max(5vw,18px)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
 </style>
 <footer><div class="wrap"><span>© 2026 Аделина Станева – психолог и психотерапевт</span><span>Сайт: <a href="https://velkoww.com" target="_blank" rel="noopener">velkoww.com</a></span></div></footer>
 
 <style>
 .mbar{display:none}
-@media(max-width:760px){.mbar{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--plum) 96%,transparent);backdrop-filter:blur(8px);box-shadow:0 -10px 30px -12px #0007}
-.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:14px;text-decoration:none;font:700 15px Manrope;color:#fff;background:#ffffff1a}
-.mbar a svg{width:19px;height:19px;fill:currentColor}.mbar .v{background:#7360f2}.mbar .z{background:var(--gold);color:#2a1c2d}
+@media(max-width:760px){.mbar{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--nav);backdrop-filter:blur(8px);box-shadow:0 -10px 30px -12px #0005}
+.mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;border-radius:14px;text-decoration:none;font:700 15px Manrope;color:var(--bi);background:var(--bf)}
+.mbar a svg{width:19px;height:19px;fill:currentColor}.mbar .v{background:#7360f2;color:#fff}.mbar .z{background:var(--gold);color:#2a1c2d}
 body{padding-bottom:76px}}
 </style>
 <nav class="mbar" aria-label="Бързи връзки"><a href="tel:+359885070842"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg> Обади се</a><a class="v" href="viber://chat?number=%2B359885070842"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c-5 0-8.6 2.6-8.6 8 0 3 1 5 2.9 6.2V21l3.1-2.4c.8.1 1.7.2 2.6.2 5 0 8.6-2.6 8.6-8.2s-3.6-8.1-8.6-8.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.3 7.6c.3-.2.7-.2.9.1l.9 1.3c.2.3.1.7-.1.9l-.5.4c.4 1 1.2 1.9 2.3 2.4l.4-.5c.2-.3.6-.3.9-.1l1.3.9c.3.2.3.6.1.9-.6.9-1.5 1.2-2.4.8a7.6 7.6 0 0 1-4.2-4.3c-.3-.9 0-1.8.4-2.8z"/></svg> Viber</a><a class="z" href="#kontakt">Запиши час</a></nav>
