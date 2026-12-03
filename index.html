@@ -19,7 +19,7 @@
 --plum:light-dark(#3d2740,#2a1c2d);--plum2:light-dark(#563a59,#3b2840);--rose:light-dark(#f0dfdb,#2b2030);
 --rose2:light-dark(#e4c6bf,#4a3442);--gold:#c99a4a;--card:light-dark(#fff,#211923);--line:light-dark(#eadcd8,#3a2d3d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
@@ -80,7 +80,7 @@ p{margin:0 0 1em;max-width:62ch}a{color:inherit}
     <div class="role">Психолог и психотерапевт · София</div>
     <h1>Място, където можете да говорите спокойно</h1>
     <p class="lead">Помагам на хора, които се борят с тревожност, депресия, напрежение или просто усещат, че не се справят сами. Без оценки, с търпение и в темпо, което е удобно за вас.</p>
-    <div class="cta"><a class="btn a" href="#kontakt">Запишете час онлайн</a><a class="btn b" href="tel:+359885070842"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg> 088 507 0842</a><a class="btn vbb" href="viber://chat?number=%2B359885070842"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c-5 0-8.6 2.6-8.6 8 0 3 1 5 2.9 6.2V21l3.1-2.4c.8.1 1.7.2 2.6.2 5 0 8.6-2.6 8.6-8.2s-3.6-8.1-8.6-8.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.3 7.6c.3-.2.7-.2.9.1l.9 1.3c.2.3.1.7-.1.9l-.5.4c.4 1 1.2 1.9 2.3 2.4l.4-.5c.2-.3.6-.3.9-.1l1.3.9c.3.2.3.6.1.9-.6.9-1.5 1.2-2.4.8a7.6 7.6 0 0 1-4.2-4.3c-.3-.9 0-1.8.4-2.8z"/></svg> Viber</a></div>
+    <div class="cta"><a class="btn a" href="#kontakt">Запишете консултация</a><a class="btn b" href="tel:+359885070842"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg> 088 507 0842</a><a class="btn vbb" href="viber://chat?number=%2B359885070842"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c-5 0-8.6 2.6-8.6 8 0 3 1 5 2.9 6.2V21l3.1-2.4c.8.1 1.7.2 2.6.2 5 0 8.6-2.6 8.6-8.2s-3.6-8.1-8.6-8.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.3 7.6c.3-.2.7-.2.9.1l.9 1.3c.2.3.1.7-.1.9l-.5.4c.4 1 1.2 1.9 2.3 2.4l.4-.5c.2-.3.6-.3.9-.1l1.3.9c.3.2.3.6.1.9-.6.9-1.5 1.2-2.4.8a7.6 7.6 0 0 1-4.2-4.3c-.3-.9 0-1.8.4-2.8z"/></svg> Viber</a></div>
     <ul class="facts"><li><b>5,0 ★</b> от 8 отзива в Google</li><li><b>Всеки ден</b> 10:00–22:00</li><li><b>Петте кьошета</b>, ул. „Свиленица“</li></ul>
   </div>
   <div class="arch"><span class="halo"></span><div class="ph"><img src="portrait.jpg" alt="Аделина Станева – психолог и психотерапевт" width="720" height="884"></div>
@@ -275,6 +275,7 @@ details p{color:var(--soft);margin:0 0 18px}
 .slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:8px}
 .slots button{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Manrope;cursor:pointer}
 .slots button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.pref{border:1.5px solid var(--line);border-radius:18px;padding:16px}.hint{margin:12px 0 0;font-size:14px;color:var(--soft);display:flex;gap:8px}.hint::before{content:"ⓘ";color:var(--gold);font-weight:700}
 .slots .no{grid-column:1/-1;color:var(--soft);font-size:15px;margin:0}
 .bkf{display:grid;gap:14px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
 .fmt{display:flex;flex-wrap:wrap;gap:8px}.fmt label{display:block}.fmt input{position:absolute;opacity:0;width:1px}
@@ -296,8 +297,8 @@ textarea{min-height:110px;resize:vertical}
 </style>
 <section class="band contact" id="kontakt"><div class="wrap">
   <div>
-    <h2 style="color:#fff">Запишете час</h2>
-    <p class="lead" style="color:#e6d4e0">Първата крачка е най-трудна. Изберете удобен ден и час, а аз ще ви се обадя да потвърдя. Предпочитате да говорите? Обадете се или пишете във Viber.</p>
+    <h2 style="color:#fff">Заявка за консултация</h2>
+    <p class="lead" style="color:#e6d4e0">Първата крачка е най-трудна. Оставете телефона си и удобно за вас време – ще ви се обадя. Предпочитате да говорите? Обадете се или пишете във Viber.</p>
     <ul class="ci">
       <li><i>☏</i><div><small>Телефон</small><a href="tel:+359885070842">088 507 0842</a></div></li>
       <li><i>✉</i><div><small>Viber</small><a href="viber://chat?number=%2B359885070842">Пишете във Viber</a></div></li>
@@ -307,24 +308,22 @@ textarea{min-height:110px;resize:vertical}
     <div class="map"><iframe title="Карта: кабинетът на ул. „Свиленица“, Петте кьошета" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=%D0%90%D0%B4%D0%B5%D0%BB%D0%B8%D0%BD%D0%B0+%D0%A1%D1%82%D0%B0%D0%BD%D0%B5%D0%B2%D0%B0+%D0%BF%D1%81%D0%B8%D1%85%D0%BE%D0%BB%D0%BE%D0%B3+%D1%83%D0%BB.+%D0%A1%D0%B2%D0%B8%D0%BB%D0%B5%D0%BD%D0%B8%D1%86%D0%B0+%D0%A1%D0%BE%D1%84%D0%B8%D1%8F&z=16&output=embed"></iframe></div>
   </div>
   <div class="bk" id="bk">
-    <div class="bks" id="bk1">
-      <div class="bkh"><b>1. Изберете ден</b><span class="bkm" id="bkm"></span></div>
-      <div class="days" id="days" tabindex="0" aria-label="Дни"></div>
-      <div class="bkh" style="margin-top:20px"><b>2. Изберете час</b></div>
-      <div class="slots" id="slots"></div>
-      <form id="f" novalidate class="bkf">
-        <div class="bkh"><b>3. Вашите данни</b></div>
-        <div class="fmt" role="radiogroup" aria-label="Вид среща"><label><input type="radio" name="fmt" value="На живо" checked><span>На живо в кабинета</span></label><label><input type="radio" name="fmt" value="Онлайн"><span>Онлайн</span></label></div>
-        <div class="two"><label>Име<input id="fn" name="name" autocomplete="name" required></label>
-        <label>Телефон<input id="fp" name="phone" type="tel" autocomplete="tel" required></label></div>
-        <label>Няколко думи за повода <span style="font-weight:400;color:var(--soft)">(по желание)</span><textarea id="fm" name="message"></textarea></label>
-        <button class="btn" type="submit" id="fs">Изберете ден и час</button>
-        <div class="ok" id="ok" role="status"></div>
-        <p class="priv">Информацията, която споделяте, остава напълно поверителна.</p>
-      </form>
-    </div>
+    <form id="f" novalidate class="bkf" style="margin:0;padding:0;border:0">
+      <div class="fmt" role="radiogroup" aria-label="Вид среща"><label><input type="radio" name="fmt" value="На живо" checked><span>На живо в кабинета</span></label><label><input type="radio" name="fmt" value="Онлайн"><span>Онлайн</span></label></div>
+      <div class="two"><label>Име<input id="fn" name="name" autocomplete="name" required></label>
+      <label>Телефон<input id="fp" name="phone" type="tel" autocomplete="tel" required></label></div>
+      <div class="pref">
+        <div class="bkh"><b>Удобен ден и час <span style="font-weight:400;color:var(--soft)">(по желание)</span></b><span class="bkm" id="bkm"></span></div>
+        <div class="days" id="days" tabindex="0" aria-label="Удобен ден"></div>
+        <div class="slots" id="slots" style="margin-top:12px"></div>
+        <p class="hint">Датата и часът на посещението се уточняват след разговор с психолога.</p>
+      </div>
+      <label>С какво мога да помогна? <span style="font-weight:400;color:var(--soft)">(по желание)</span><textarea id="fm" name="message"></textarea></label>
+      <button class="btn" type="submit" id="fs">Изпратете заявка</button>
+      <div class="ok" id="ok" role="status"></div>
+      <p class="priv">Информацията, която споделяте, остава напълно поверителна.</p>
+    </form>
     <div class="done" id="done" hidden></div>
-    <p class="demo" style="margin:10px 0 0">Демо: свободните часове са примерни.</p>
   </div>
 </div></section>
 
@@ -405,22 +404,22 @@ qb.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
 const DN=['нд','пн','вт','ср','чт','пт','сб'],MN=['януари','февруари','март','април','май','юни','юли','август','септември','октомври','ноември','декември'];
 const now=new Date(),D=[];for(let i=1;i<=14;i++){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()+i);D.push(d)}
 const HRS=[10,11,12,13,14,15,16,17,18,19,20,21];
-const busy=(d,h)=>((d.getDate()*7+h*13+d.getMonth()*3)%5)<2;
+const busy=()=>false;
 let sd=null,sh=null;const days=document.getElementById('days'),slots=document.getElementById('slots'),fs=document.getElementById('fs'),bkm=document.getElementById('bkm');
-const lbl=()=>{fs.textContent=sd&&sh!=null?`Запишете ${DN[sd.getDay()]}, ${sd.getDate()} ${MN[sd.getMonth()]} в ${sh}:00`:'Изберете ден и час';fs.classList.toggle('off',!(sd&&sh!=null))};
-const drawSlots=()=>{if(!sd){slots.innerHTML='<p class="no">Първо изберете ден.</p>';return}
+const lbl=()=>{};
+const drawSlots=()=>{if(!sd){slots.innerHTML='<p class="no">Изберете ден, за да видите часовете.</p>';return}
  slots.innerHTML=HRS.map(h=>`<button type="button" data-h="${h}" ${busy(sd,h)?'disabled aria-label="'+h+':00 – зает"':''} aria-pressed="${sh===h}">${h}:00</button>`).join('')};
 days.innerHTML=D.map((d,i)=>`<button type="button" data-i="${i}" aria-pressed="false"><span>${DN[d.getDay()]}</span><b>${d.getDate()}</b><span>${MN[d.getMonth()].slice(0,3)}</span></button>`).join('');
 days.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sd=D[+b.dataset.i];sh=null;bkm.textContent=MN[sd.getMonth()]+' '+sd.getFullYear();days.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawSlots();lbl()});
 slots.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;sh=+b.dataset.h;slots.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));lbl()});
 drawSlots();lbl();
-const f=document.getElementById('f'),ok=document.getElementById('ok'),done=document.getElementById('done'),bk1=document.getElementById('bk1');
+const f=document.getElementById('f'),ok=document.getElementById('ok'),done=document.getElementById('done'),bk1=f;
 const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 f.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('fn').value.trim(),p=document.getElementById('fp').value.trim();ok.style.display='block';
- if(!sd||sh==null){ok.textContent='Моля, изберете ден и час.';return}
  if(!n||p.replace(/\D/g,'').length<9){ok.textContent='Моля, попълнете име и телефон.';return}
  ok.style.display='none';const fm=f.querySelector('input[name=fmt]:checked').value;
- done.innerHTML=`<div class="ck">✓</div><h3>Благодаря, ${esc(n)}!</h3><p>Заявихте час за <b>${DN[sd.getDay()]}, ${sd.getDate()} ${MN[sd.getMonth()]} в ${sh}:00</b> (${fm.toLowerCase()}).</p><p>Ще ви се обадя на ${esc(p)}, за да потвърдя.</p><p class="demo">Демо: в готовия сайт заявката ще пристига директно при Аделина.</p><button type="button" id="again">Нова заявка</button>`;
+ const pr=sd?`${DN[sd.getDay()]}, ${sd.getDate()} ${MN[sd.getMonth()]}${sh!=null?' около '+sh+':00':''}`:'';
+ done.innerHTML=`<div class="ck">✓</div><h3>Благодаря, ${esc(n)}!</h3><p>Получих заявката ви (${fm.toLowerCase()})${pr?' с удобно време <b>'+pr+'</b>':''}.</p><p>Ще ви се обадя на ${esc(p)}. Датата и часът на посещението ще уточним в разговора.</p><p class="demo">Демо: в готовия сайт заявката ще пристига директно при Аделина.</p><button type="button" id="again">Нова заявка</button>`;
  bk1.hidden=true;done.hidden=false;f.reset();sd=null;sh=null;days.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed','false'));bkm.textContent='';drawSlots();lbl()});
 done.addEventListener('click',e=>{if(e.target.id==='again'){done.hidden=true;bk1.hidden=false}});
 
